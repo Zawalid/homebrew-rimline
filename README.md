@@ -14,10 +14,9 @@ Rimline needs macOS 13 or later.
 
 ## First launch
 
-Rimline is not notarized by Apple yet, so macOS asks you to confirm it once: open it, close the warning, then System
-Settings, Privacy & Security, Open Anyway. Or in Terminal: `xattr -dr com.apple.quarantine /Applications/Rimline.app`.
+Rimline is notarized by Apple from version 1.2.2, so it opens like any other app.
 
-Rimline then asks for Accessibility access, which it needs to read your trackpad and move windows. Nothing leaves your Mac.
+Rimline asks for Accessibility access, which it needs to read your trackpad and move windows. Nothing leaves your Mac.
 
 ## Updates
 
